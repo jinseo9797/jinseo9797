@@ -1,18 +1,12 @@
-# 김진서 | 데이터 포트폴리오
+# 김진서 | 데이터 분석 포트폴리오
 
-## 환경별 쿼리 연습
+## 분석 프로젝트
 
-| 프로젝트 | 실습 내용 |
-| --- | --- |
-| [Forever RPG](https://github.com/jinseo9797/forever-rpg-mssql-dba) | SQL Server에서 게임 아이템 구매를 트랜잭션으로 처리하고, 두 세션에서 잠금과 데드락을 재현했습니다. |
-| [SQL Server Operations Lab](https://github.com/jinseo9797/SQL-Server-Operations-Lab) | WideWorldImporters에서 시스템 뷰를 이용해 스키마별 테이블과 각 테이블의 행 수 및 할당 공간을 조회했습니다. |
-| [AudioLog](https://github.com/jinseo9797/audiolog-mysql-dba) | MySQL에서 청취 기록 10만 건을 대상으로 최근 청취 이력 조회를 튜닝하고, 백업을 복원한 뒤 원본과 비교했습니다. |
-| [PostgreSQL DBA Lab](https://github.com/jinseo9797/postgresql-dba-lab) | 전자상거래 DB를 설계하고 주문 트랜잭션과 인덱스 적용 전후의 실행 계획을 살펴봤습니다. |
-
-## 데이터 분석 실습
-
-- [H&M 고객 재구매 분석](https://github.com/jinseo9797/hm-repurchase-analysis)
-- [커피숍 매출 분석](https://github.com/jinseo9797/coffee-shop-sales-analysis)
+| 프로젝트 | 분석한 내용 | 사용 도구 |
+| --- | --- | --- |
+| [WoW 확장팩 출시 후 복귀 분석](https://github.com/jinseo9797/game-data-analysis) | 출시 전 4주간 보이지 않던 캐릭터 ID 1,489개 중 334개가 출시 후 28일 안에 다시 관측됐습니다. 복귀 후에도 활동을 이어갔는지, 어디까지 성장했는지 살펴봤습니다. | SQL Server · Tableau |
+| [H&M 고객 재구매 분석](https://github.com/jinseo9797/hm-repurchase-analysis) | 첫 구매가 관측된 뒤 30일간 추적할 수 있는 고객을 대상으로, 구매 시점과 채널에 따라 재구매율이 어떻게 달라지는지 비교했습니다. | Python · pandas · Matplotlib |
+| [커피숍 매출 분석](https://github.com/jinseo9797/coffee-shop-sales-analysis) | 3개 매장의 월매출 변화를 월별 일수, 하루 평균 거래 기록 수, 기록당 매출로 나누어 살펴봤습니다. | SQL Server · Tableau |
 
 ## SQL 실습
 
